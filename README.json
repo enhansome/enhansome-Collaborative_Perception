@@ -3059,7 +3059,7 @@
                 "open_issues": 1,
                 "owner": "wang-jh18-SVM",
                 "repo": "Griffin",
-                "stars": 130,
+                "stars": 131,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:22:28.355Z"
@@ -4183,11 +4183,11 @@
                 "id": 108102826,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T06:12:25Z",
-                "open_issues": 990,
+                "last_commit": "2026-11-29T02:12:55Z",
+                "open_issues": 977,
                 "owner": "carla-simulator",
                 "repo": "carla",
-                "stars": 14720,
+                "stars": 14726,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -4220,7 +4220,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T07:46:08.172Z",
+    "last_updated": "2026-11-29T07:24:15.819Z",
     "original_repository_info": {
       "archived": false,
       "description": "This repository is a paper digest of recent advances in collaborative / cooperative / multi-agent perception for V2I / V2V / V2X autonomous driving scenario.",
