@@ -673,7 +673,7 @@
                 "open_issues": 0,
                 "owner": "yihangtao",
                 "repo": "MVIG",
-                "stars": 5,
+                "stars": 6,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:22:28.355Z"
@@ -2527,7 +2527,7 @@
                 "open_issues": 47,
                 "owner": "AIR-THU",
                 "repo": "DAIR-V2X",
-                "stars": 657,
+                "stars": 656,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:22:28.355Z"
@@ -3409,7 +3409,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-11T21:22:24Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "UCR-CISL",
                 "repo": "CooperScene",
                 "stars": 10,
@@ -3957,7 +3957,7 @@
                 "open_issues": 47,
                 "owner": "AIR-THU",
                 "repo": "DAIR-V2X",
-                "stars": 657,
+                "stars": 656,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:22:28.355Z"
@@ -4183,11 +4183,11 @@
                 "id": 108102826,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-29T02:12:55Z",
-                "open_issues": 977,
+                "last_commit": "2026-11-30T00:29:54Z",
+                "open_issues": 978,
                 "owner": "carla-simulator",
                 "repo": "carla",
-                "stars": 14726,
+                "stars": 14732,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -4220,7 +4220,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T07:24:15.819Z",
+    "last_updated": "2026-11-30T08:18:45.959Z",
     "original_repository_info": {
       "archived": false,
       "description": "This repository is a paper digest of recent advances in collaborative / cooperative / multi-agent perception for V2I / V2V / V2X autonomous driving scenario.",
